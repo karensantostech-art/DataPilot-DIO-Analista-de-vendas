@@ -50,8 +50,8 @@ Clone o repositório com o comando:
 **Via Git:**
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
-cd seu-repositorio
+git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/karensantostech-art/DataPilot-DIO-Analista-de-vendas.git)
+cd DataPilot-DIO-Analista-de-vendas
 ```
 
 Caso não tenha o git instalado, baixe o arquivo ZIP diretamente pelo botão verde 
