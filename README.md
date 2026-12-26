@@ -37,7 +37,7 @@ receita por mês e desempenho por produto
 ![Painel interativo do DataPilot - Parte 2](prints/painel_interativo_parte_2.png)
   
 * Print de uma conversa respondida no chat com os dados
-![Painel interativo do DataPilot - Parte 2](prints/conversa_llm.png)
+![Chat do DataPilot respondendo pergunta sobre vendas](prints/conversa_llm.png)
 
 ### Pré-requisitos e criação/ativação do ambiente virtual
 - Python 3 instalado;
