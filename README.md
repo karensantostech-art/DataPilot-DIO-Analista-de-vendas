@@ -118,6 +118,10 @@ DataPilotDio/
 │   └── sales.csv           # Dados brutos de vendas
 ├── data_processed/
 │   └── data_processed.csv  # Dados tratados e padronizados
+├── prints/ # Prints do funcionamento do projeto
+    ├── conversa_llm.png
+    ├── painel_interativo_parte_1.png
+    ├── painel_interativo_parte_2.png
 ├── src/
 │   ├── __init__.py         # Torna a pasta src um pacote Python
 │   ├── llm.py              # Integração com a API do OpenRouter e prompts
