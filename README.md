@@ -32,9 +32,12 @@ receita por mês e desempenho por produto
 
 ## Demonstração em Funcionamento
 * Print do painel interativo (KPIs, filtros e gráfico)
+![Painel interativo do DataPilot - Parte 1](2026-12-24(1).png)
 
+![Painel interativo do DataPilot - Parte 2](2026-12-24(2).png)
   
 * Print de uma conversa respondida no chat com os dados
+
 
 ### Pré-requisitos e criação/ativação do ambiente virtual
 - Python 3 instalado;
