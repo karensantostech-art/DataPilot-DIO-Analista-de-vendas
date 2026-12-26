@@ -1,4 +1,4 @@
-# DataPilot
+# DataPilot - LLM Analista de Vendas
 
 ## Visão Geral e Origem dos Dados
 
