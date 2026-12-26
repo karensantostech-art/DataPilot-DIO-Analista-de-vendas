@@ -32,11 +32,14 @@ receita por mês e desempenho por produto
 
 ## Demonstração em Funcionamento
 * Print do painel interativo (KPIs, filtros e gráfico)
+
 ![Painel interativo do DataPilot - Parte 1](prints/painel_interativo_parte_1.png)
+
 
 ![Painel interativo do DataPilot - Parte 2](prints/painel_interativo_parte_2.png)
   
 * Print de uma conversa respondida no chat com os dados
+
 ![Chat do DataPilot respondendo pergunta sobre vendas](prints/conversa_llm.png)
 
 ### Pré-requisitos e criação/ativação do ambiente virtual
@@ -119,9 +122,9 @@ DataPilotDio/
 ├── data_processed/
 │   └── data_processed.csv  # Dados tratados e padronizados
 ├── prints/ # Prints do funcionamento do projeto
-    ├── conversa_llm.png
-    ├── painel_interativo_parte_1.png
-    ├── painel_interativo_parte_2.png
+│   ├── conversa_llm.png
+│   ├── painel_interativo_parte_1.png
+│   ├── painel_interativo_parte_2.png
 ├── src/
 │   ├── __init__.py         # Torna a pasta src um pacote Python
 │   ├── llm.py              # Integração com a API do OpenRouter e prompts
