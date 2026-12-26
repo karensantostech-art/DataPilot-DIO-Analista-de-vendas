@@ -1,4 +1,5 @@
 # DataPilot - LLM Analista de Vendas
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 ## Visão Geral e Origem dos Dados
 
@@ -31,9 +32,10 @@ receita por mês e desempenho por produto
 
 ## Demonstração em Funcionamento
 * Print do painel interativo (KPIs, filtros e gráfico)
+
+  
 * Print de uma conversa respondida no chat com os dados
 
-## Instalação, Configuração do `.env` e Execução
 ### Pré-requisitos e criação/ativação do ambiente virtual
 - Python 3 instalado;
 - Git (opcional, para clonar o repositório);
